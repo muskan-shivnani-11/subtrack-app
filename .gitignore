@@ -11,3 +11,4 @@ build/
 web-build/
 coverage/
 *.log
+.subtrack-git-backup/
